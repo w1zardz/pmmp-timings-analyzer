@@ -841,3 +841,4 @@ document.addEventListener('DOMContentLoaded', () => {
     function showError(msg) { clearError(); const e = document.createElement('div'); e.className = 'error-msg'; e.textContent = msg; document.querySelector('.input-group').appendChild(e); }
     function clearError() { document.querySelectorAll('.error-msg').forEach(e => e.remove()); }
 });
+
